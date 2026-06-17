@@ -1,0 +1,38 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    background-color: #fcfbf7;
+    color: #2b2b2b;
+}
+
+/* Styling Req: Enlarge the caption with font-size */
+caption {
+    font-size: 26px;
+    font-family: 'Georgia', serif;
+    color: #8b0000;
+}
+
+/* Styling Req: Colour the <th> row with background-color and color */
+th {
+    background-color: #2c3e50;
+    color: #ffffff;
+}
+
+/* Class Selector: Styles the cuisine section divider rows */
+.section-header {
+    background-color: #e2e8f0;
+    color: #2c3e50;
+    font-family: 'Georgia', serif;
+    font-size: 18px;
+}
+
+/* Extra basic styling within allowed constraints */
+table {
+    background-color: #ffffff;
+   
+    
+}
+
+td {
+    font-size: 15px;
+}
